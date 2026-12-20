@@ -1,15 +1,24 @@
-Global Feedback & Branch Performance Dashboard
 About the Project
+This project explores customer feedback and branch performance using Power BI.
 
-This project reviews customer feedback and branch performance to better understand how different locations are performing.
+I created this dashboard to bring customer review information together and make it easier to understand how different branches are performing and how customer ratings change over time.
 
-I wanted to explore how customer feedback and business data can be used to identify patterns, compare branch performance, and highlight areas that may need attention.
+Dashboard Overview
+The dashboard includes:
 
-The dashboard brings important information together in one place, making it easier to review performance and understand what the data is showing.
+Rating by Branch: Compares customer ratings across branches.
+Review ID by Year: Shows review activity across different years.
+Review ID by Reviewer Location: Displays where customer reviews come from.
+Average Rating by Month: Shows monthly changes in average ratings.
+Tools Used
+Microsoft Power BI
+Data Preparation and Transformation
+Data Visualization
+Business Reporting
+Project Purpose
+The goal was to present customer feedback in a clear visual format and make it easier to explore branch performance and customer review trends.
 
-Project Goals
-Review customer feedback across different branches.
-Compare branch performance.
-Identify patterns and areas that may need improvement.
-Present information in a clear and easy-to-understand dashboard.
-Explore how reporting can support better business decisions.
+What I Learned
+Working on this project helped me develop my Power BI skills and understand how business information can be organized into useful reports.
+
+It also allowed me to practice presenting data in a way that is easier for others to understand.
