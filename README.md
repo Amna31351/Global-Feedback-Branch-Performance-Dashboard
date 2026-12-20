@@ -1,4 +1,5 @@
 About the Project
+
 This project explores customer feedback and branch performance using Power BI.
 
 I created this dashboard to bring customer review information together and make it easier to understand how different branches are performing and how customer ratings change over time.
